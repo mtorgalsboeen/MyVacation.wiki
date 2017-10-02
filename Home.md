@@ -3,8 +3,8 @@
 ### Team Members:
 Mathis Torgalsboeen, QA Manager
 - Email: mtorgalsboeen@csumb.edu
-- Github: 
-- Slack: 
+- Github: https://github.com/mtorgalsboeen
+- Slack: @mtorgalsboeen 
 
 Thalia Villalobos, Chief System Engineer
 - Email: tvillalobos@csumb.edu
