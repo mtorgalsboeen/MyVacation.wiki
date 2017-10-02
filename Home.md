@@ -12,14 +12,14 @@ Thalia Villalobos, Chief System Engineer
 - Slack: @thalia
 
 Sarah Villegas, Project Manager/Product Owner
-- Email:
-- Github: 
-- Slack: 
+- Email: svillegas@csumb.edu
+- Github: @aceLeVillegas
+- Slack: @svillegas
 
 Christopher Williams, Chief Software Architect
-- Email:
-- Github: 
-- Slack: 
+- Email: chrwilliams@csumb.edu
+- Github: https://github.com/ChristopherLeeWilliams
+- Slack: @Christopher Williams 
 
 
 ### Deliverables:
