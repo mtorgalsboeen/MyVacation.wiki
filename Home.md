@@ -26,7 +26,7 @@ Christopher Williams, Chief Software Architect
 
 
 ## Motivation:
-
+We wanted to create an application that can make vacation planning easier. We realized that there wasn't  an application out there that had the ability to create a check/task list and also schedule your vacation with recommendations of places to visit. Our application My Vacation will allow users to plan out their whole vacation from creating a to-do list to sites to visit and more. 
 
 ## Approach and Technologies:
 ### Platform:
