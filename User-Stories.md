@@ -14,7 +14,7 @@
 * I can cancel the creation
 * When I click the save button, my trip is saved and listed under my trips. 
 
-## #5 As a user, I want to be able to add a place as a trip favorite, so that I can easily include the place anywhere in my trip.
+## #5 As a user, I should be able to add a place as a trip favorite so that I can easily include the place anywhere in my trip.
 * When I click the “Add to Favorites” button a drop down menu of all my trips are listed.
 * When I select a trip to add a new favorite place to, a message appears letting me know that it was added. 
 * When I select a trip to add a duplicate favorite place to, a message appears letting me know that the place already exists. 
@@ -28,7 +28,7 @@
 
 ## #9
 
-## #10 As a user, I want to be able to delete trip so that I can keep my trip listing organized.
+## #10 As a user, I should be able to delete trip so that I can keep my trip listing organized.
 * When I click the “Delete Trip” button, a confirmation window appears. 
 * I can cancel a delete in the confirmation window.
 * After canceling a delete, the trip is still listed under my trips.
