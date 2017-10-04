@@ -1,4 +1,9 @@
-## #1) 
+## #1) As a user, I should be able to create an account in My vacation via my Gmail account, so I can have access to my personal information. 
+- login button will ask to login or create a new account.
+- When I click on new account, a window will appear from Gmail. 
+- I will have to enter my full name, create a password, my birthday, and phone number.
+- Once I click on submit, I can go back to My vacation and login using my new Gmail account. 
+
 ## #2) As a user, I should be able to search for places to entertain myself on my vacation. This is so I could experience most out of my vacation and satisfied.
 * When I search for "entertainment" it should locate and find entertainment nearby(Karaoke bar, festivals, concerts etc). 
 * I could save those entertainments I like for other times.
@@ -6,6 +11,7 @@
 * I could get GPS-coordinations do place.
 * I could see others review for those entertainments.
 * I could share those entertainments with others.
+
 ## #3) As a user I would want to save places I like and that I've visited and known is good. In that way, I could also easily access them and from my "log" or "favorites" folder.
 * I could save places as favorites.
 * I could comment places, and note what I liked about them.
