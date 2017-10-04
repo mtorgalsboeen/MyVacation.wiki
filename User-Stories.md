@@ -42,7 +42,11 @@
 
 ## #8)
 
-## #9)
+## #9)As a user, I should be able to share my list of task to other users, so other users can view my list.
+- I click on login button to My Vacation 
+- I click on my list and select the list I am going to share.
+- Press the share button, a message window will appear asking to enter the user e-mail. 
+- Select the send button, a message will appear confirming that my list was shared. 
 
 ## #10) As a user, I should be able to delete trip so that I can keep my trip listing organized.
 * When I click the “Delete Trip” button, a confirmation window appears. 
