@@ -1,8 +1,13 @@
-## #1
-
-## #2
-
-## #3
+## #1 
+## #2 As a user, I should be able to search for places to entertain myself on my vacation. This is so I could experience most out of my vacation and satisfied.
+* When I search for "entertainment" it should locate and find entertainment nearby(Karaoke bar, festivals, concerts etc). 
+* I could save those entertainments I like for other times.
+* I could review those entertainments I apply for.
+* I could get GPS-cordinations do place.
+## #3 As a user I would want to save places I like and that I've visited and know is good. In that way I could also easily access them and from my "log" or "favorites" folder.
+* I could save places as favorites.
+* I could comment places, and note what I liked about them.
+* I could add the places for my next trip.
 
 ## #4 As a user, I should be able to create a new unique trip so that I can keep each trip separate and organized.
 * When I click the “New Trip” button, I am taken to a trip creation page.
