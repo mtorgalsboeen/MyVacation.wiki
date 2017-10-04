@@ -29,10 +29,6 @@ Christopher Williams, Chief Software Architect
 
 
 ## Approach and Technologies:
-
-
-## Dependencies and risks:
-
 ### Platform:
 * Cloud9 
   * Cloud based integrated development environment.
@@ -84,6 +80,10 @@ Christopher Williams, Chief Software Architect
 ![System Overview](https://lh4.googleusercontent.com/L3KfieCd7Mv6vnLUfhy6PnM-CytEdxKvbMXfp-8z6Dx9BumAh8_SvZ2JKt9zEhD5jRodmprA6FdpfJY=w3736-h2016-rw)
 
 ***
+
+## Dependencies and risks:
+
+
 
 ## Milestone 1: 
 
