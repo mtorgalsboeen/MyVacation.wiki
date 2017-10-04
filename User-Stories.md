@@ -4,10 +4,15 @@
 * I could save those entertainments I like for other times.
 * I could review those entertainments I apply for.
 * I could get GPS-cordinations do place.
+* I could see others review for those entertainments.
+* I could share those entertainments with others.
 ## #3 As a user I would want to save places I like and that I've visited and know is good. In that way I could also easily access them and from my "log" or "favorites" folder.
 * I could save places as favorites.
 * I could comment places, and note what I liked about them.
 * I could add the places for my next trip.
+* I could mark date for when I visited place.
+* I could delete places in future.
+* I could share those locations with others.
 
 ## #4 As a user, I should be able to create a new unique trip so that I can keep each trip separate and organized.
 * When I click the “New Trip” button, I am taken to a trip creation page.
