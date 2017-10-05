@@ -6,3 +6,4 @@ Set up the foundation of our application which includes connecting cloud9 with H
 
  
 ## Milestone 3:  
+Determine if extra features have time to be implemented. If so, extra feature will be implements and tested, however if not then fix any last minute bugs. Overall, the goal is to fix any bugs and put any last touches on the web application so that it is ready to deploy. 
