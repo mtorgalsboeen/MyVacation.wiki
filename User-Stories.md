@@ -36,11 +36,26 @@
 * When I select a trip to add a duplicate favorite place to, a message appears letting me know that the place already exists. 
 * I can cancel adding a favorite
 
-## #6)
+## #6)As a user, I should be able to create a To Do list for a specific trip. 
+* When I click the "Create To Do List" button small screen with pop up. 
+* I can name the To Do list. 
+* I can add a single task at a time. 
+* I can save the To Do List. 
+* I can cancel creating the To Do list. 
+* When I click the Done button, my To Do list will be saved and listed under my To Do list for that specific trip.  
 
-## #7)
+## #7)As a user, I should be able to mark an item on a to do list as completed for a specific trip. 
+* When I click on "To Do Lists" button, I am taken to the To Do Lists page. 
+* When I click on a specific To Do List a small screen pop up the To Do list will appear. 
+* I can check the box associated to the task I have completed 
+* I can save the To Do List. 
+* I can cancel creating the To Do list. 
+* When I click the Done button, my To Do list will be saved and listed under my To Do list for that specific trip.  
 
-## #8)
+## #8)As a user, I should be able to mark a to do list as completed for a specific trip. 
+* When I click on "To Do Lists" button, I am taken to the To Do Lists page. 
+* When I click on a specific To Do List a small screen pop up the To Do list will appear.
+* When I check the box to the last task the check list will be marked as completed. 
 
 ## #9)As a user, I should be able to share my list of task to other users, so other users can view my list.
 - I click on login button to My Vacation 
