@@ -49,7 +49,7 @@
 
 ![System Overview](https://lh4.googleusercontent.com/L3KfieCd7Mv6vnLUfhy6PnM-CytEdxKvbMXfp-8z6Dx9BumAh8_SvZ2JKt9zEhD5jRodmprA6FdpfJY=w3736-h2016-rw)
 
-[![N|Solid](https://drive.google.com/file/d/0B6qTqyBDVn1FLTlqek91N1lfRzg/view?usp=sharing)](https://drive.google.com/file/d/0B6qTqyBDVn1FLTlqek91N1lfRzg/view?usp=sharing)
+[![System Overview](https://i.ytimg.com/vi/SfLV8hD7zX4/maxresdefault.jpg)](https://drive.google.com/file/d/0B6qTqyBDVn1FLTlqek91N1lfRzg/view?usp=sharing)
 
 ***
 
