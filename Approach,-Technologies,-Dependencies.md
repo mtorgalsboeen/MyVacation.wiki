@@ -52,5 +52,19 @@
 
 ## Dependencies and Risks:
 
-
-  
+### Risks:
+* MongoDB
+  * It may take us a while to adjust to this NoSQL database program. 
+* APIs
+  * We could have problems when saving data received from user API queries.
+    * Specifically: developing a standard set of data to save as well as what to do in case of API failure.
+  * Reading and properly using the documentation provided.  
+### Dependencies:
+* Yelp API
+  * Used when user searches for different attractions, entertainment, etc... 
+* Google API
+  * For logging in and authenticating users. 
+* MongoLAB
+  *  Our database host. 
+* Heroku
+  * Our application host.
