@@ -11,7 +11,7 @@
 
 
 ![Create Vacation](http://i67.tinypic.com/2mimgo.png)
-![Entertainment Page](http://i65.tinypic.com/jsm34x.png)
+![Entertainment Page](http://i67.tinypic.com/2nknpzo.png)
 
 ![](http://i67.tinypic.com/24wys9f.png)
 ![](http://i64.tinypic.com/30t74n7.png)
