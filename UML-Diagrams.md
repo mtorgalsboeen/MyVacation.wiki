@@ -1,7 +1,7 @@
 # Case Diagram
 
 # Activity Diagram
-
+![Activity Diagram](http://i65.tinypic.com/15q2er9.png)
 # Class Diagram
 
 # Sequence diagram
