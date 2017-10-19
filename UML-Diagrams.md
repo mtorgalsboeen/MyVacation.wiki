@@ -5,6 +5,6 @@
 # Class Diagram
 
 # Sequence diagram
-![lasdf](http://i67.tinypic.com/afbxi1.jpg)
+![lasdf](http://i65.tinypic.com/30tgs9z.jpg)
 
-![lasdf](http://i63.tinypic.com/29mt9mo.jpg)
+![lasdf](http://i65.tinypic.com/n3sweo.jpg)
