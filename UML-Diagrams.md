@@ -3,7 +3,7 @@
 ![lasdf](http://i63.tinypic.com/2m4wyv4.png)
 
 # Activity Diagram
-![Activity Diagram](http://i65.tinypic.com/mcynw1.png)
+![Activity Diagram](http://i66.tinypic.com/2wgx1zs.png)
 
 # Sequence diagram
 ![lasdf](http://i65.tinypic.com/30tgs9z.jpg)
